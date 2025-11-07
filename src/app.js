@@ -4,6 +4,7 @@ const cors = require('cors');
 const morgan = require('morgan');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
+const errorMiddleware = require('./middleware/errorMiddleware');
 
 const {
   GLOBAL_RATE_LIMIT_WINDOW_MS,
@@ -40,5 +41,14 @@ const limiter = rateLimit({
 });
 
 app.use(limiter);
+
+// Base route
+app.get('/', (req, res) => response(res, 200, 'Revital API is running'));
+
+// 404
+app.use((req, res) => response(res, 404, 'Route not found'));
+
+// Error handler
+app.use(errorMiddleware);
 
 module.exports = app;
