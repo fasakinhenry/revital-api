@@ -1,0 +1,23 @@
+{
+  "name": "revital-api",
+  "version": "1.0.0",
+  "description": "An AI powered that helps students to learn new concepts",
+  "keywords": [
+    "AI",
+    "learning",
+    "NodeJs",
+    "Express",
+    "API"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/revital-api"
+  },
+  "license": "ISC",
+  "author": "Fasakin Henry",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
